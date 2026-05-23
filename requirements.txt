@@ -1,0 +1,9 @@
+lxml>=4.9.0
+pymupdf
+streamlit
+streamlit-option-menu
+pillow
+nltk
+sumy
+scikit-learn
+matplotlib

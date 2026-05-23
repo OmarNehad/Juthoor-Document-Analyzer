@@ -1,0 +1,1814 @@
+[
+    {
+        "page": 0,
+        "text": "Assignment 01 — Intelligent Document Analyzer (Without LLMs) ",
+        "font_size": 15.960000038146973,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "Objective ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "This is actually a  “real AI engineering” assignment because it forces trainees to combine: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "File processing  ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "NLP fundamentals  ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Information retrieval  ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Text preprocessing  ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Practical software engineering  ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "…without hiding behind GPT APIs. ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "Note: Use your Colab’s cloud account or Github to perform the assiggnment and share ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "the lnik to your solution  ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "Assignment: ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "Build a simple AI-powered document analysis application using ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Python OR JavaScript ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "only",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": ", without using any GPT, LLM, or external generative AI APIs. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "The system should allow the user to upload a ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "PDF",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": " or ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "DOCX",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": " file and perform the following ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "tasks: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Required Features ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "Feature-1) Document Summarization ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "Generate a summary of the uploaded document. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Requirements ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Summary length must be: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Not less than 10%",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": " of the original document size/pages. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Summary should preserve: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Main ideas ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Important concepts ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Key information ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Important Restriction ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 0,
+        "text": " Do NOT use: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "ChatGPT APIs ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Gemini APIs ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Claude APIs ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Any hosted LLM service ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": " Allowed: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Classical NLP ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Statistical summarization ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Extractive summarization libraries ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 0,
+        "text": "Feature-2) Heading & Subheading Extraction ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "Extract: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Main headings ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Subheadings ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Section titles ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "…and display them as a structured index/table of contents. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Example: ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "1. Introduction ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "   1.1 Problem Statement ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "   1.2 Objectives ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "2. Methodology ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "   2.1 Dataset ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "   2.2 Preprocessing ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "Feature-3) Semantic Search ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "Allow the user to search for: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "A keyword ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "OR ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "A topic/sentence ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "The system should: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Search semantically inside the document ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Return the most relevant paragraphs/sentences ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Display: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Match score / similarity rank ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Page number if possible ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Technical Constraints ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "Allowed Technologies ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "Python ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "Recommended stack: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Purpose ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "Suggested Libraries ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 1,
+        "text": "PDF extraction ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "PyMuPDF, pdfplumber, PyPDF2 ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "DOCX extraction ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "python-docx ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "NLP preprocessing nltk, spacy ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Summarization ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "sumy, gensim, transformers (non-LLM local models only) ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Semantic search ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "sentence-transformers, scikit-learn, faiss ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "Similarity ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 1,
+        "text": "cosine_similarity ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Purpose ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "Suggested Libraries ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "Web UI ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "streamlit, flask, gradio ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "JavaScript / Node.js ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "Recommended stack: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Purpose ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "Suggested Libraries ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "PDF parsing ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "pdf-parse ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "DOCX parsing mammoth ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "NLP ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "natural, compromise ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Embeddings @tensorflow/tfjs, universal-sentence-encoder ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Similarity ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "cosine similarity packages ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Frontend ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "React / Next.js ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Guidance for Students ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "1) You Are NOT Required to Build an LLM ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "This assignment focuses on: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "NLP fundamentals ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Embeddings ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Statistical AI methods ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Semantic similarity ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Information retrieval ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "NOT generative AI. ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "2) Recommended System Pipeline ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 2,
+        "text": "Upload File ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "    ↓ ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Extract Raw Text ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "    ↓ ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Clean & Preprocess Text ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "    ↓ ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "Split into Sections / Sentences ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "    ↓ ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "├",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "── Summarization ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "├",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "── Heading Extraction ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 2,
+        "text": "└── Semantic Search ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "3) Suggested Approaches ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "3. A) Summarization Approaches ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Option 1 — Frequency-Based ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Summarization ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Option 2 — TextRank Algorithm ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Steps: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "1.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Tokenize text ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "2.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Remove stopwords ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "3.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Score sentences by keyword ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "frequency ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "4.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Select top-ranked sentences ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": " Beginner-friendly ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Recommended libraries: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "sumy ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "gensim ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "This is similar to PageRank for sentences. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": " Strong recommendation for first ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "assignment ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "3. B) Heading Detection Ideas ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Students can use: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Heuristics ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Font size ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Bold text ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Numbered titles ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "ALL CAPS patterns ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Short standalone lines ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "OR ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Structural Detection ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "For DOCX: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Heading styles (Heading 1, Heading 2) ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "For PDFs: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Font metadata from PyMuPDF ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "3. C) Semantic Search Ideas ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Beginner Option ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Advanced Option ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 3,
+        "text": "Use TF-IDF: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Sentence → Vector ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "Use sentence embeddings: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 3,
+        "text": "sentence-transformers ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Query → Vector ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Cosine Similarity → Rank Results ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Libraries: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "TfidfVectorizer ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "cosine_similarity ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "MiniLM models ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Example models: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "all-MiniLM-L6-v2 ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "paraphrase-MiniLM-L6-v2 ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "These are embedding models, NOT chat ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "LLMs. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Important Clarification About AI Usage ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": "Students MAY use ChatGPT or GPT tools ONLY for: ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Understanding concepts ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Generating boilerplate code ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Debugging ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Asking implementation questions ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Students MAY ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": "NOT",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": ": ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Use GPT APIs inside the solution ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Delegate summarization/search directly to LLMs ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Upload documents to external AI services for processing ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "The core logic must be implemented programmatically. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Suggested Deliverables ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": "Required Submission ",
+        "font_size": 12.0,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": "1.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Source code ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "2.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "README file ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "3.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Screenshots or demo video ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "4.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Sample test documents ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "5.",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Short technical explanation: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "o",
+        "font_size": 9.984000205993652,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Libraries used ",
+        "font_size": 12.02400016784668,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Architecture ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "o",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Challenges faced ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Evaluation Criteria ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 4,
+        "text": "Criteria ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Weight ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Document Summarization Quality ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "25% ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 4,
+        "text": "Heading & Subheading Extraction Accuracy 20% ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Criteria ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Weight ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Semantic Search Quality & Ranking ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "25% ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Code Quality & Architecture ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "15% ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "UI/UX & User Experience ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "10% ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Creativity / Bonus Features ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "5% ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Recommended Learning Topics Before Starting ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 5,
+        "text": "Students should review: ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Tokenization ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Stopwords ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Cosine similarity ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Vector embeddings ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "TF-IDF ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Sentence embeddings ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "•",
+        "font_size": 9.960000038146973,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Basic NLP preprocessing ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Final Guidance to Students ",
+        "font_size": 14.039999961853027,
+        "is_bold": true
+    },
+    {
+        "page": 5,
+        "text": "This assignment is intentionally designed to simulate a real-world AI engineering problem ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "using classical NLP and semantic techniques rather than relying on generative AI APIs. ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "Focus on understanding the pipeline, experimenting with different methods, and building a ",
+        "font_size": 12.0,
+        "is_bold": false
+    },
+    {
+        "page": 5,
+        "text": "clean, working system step by step. ",
+        "font_size": 12.0,
+        "is_bold": false
+    }
+]
